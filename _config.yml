@@ -1,0 +1,12 @@
+# GitHub Pages serves this repo's root. Keep the working files off the live site.
+exclude:
+  - CLAUDE.md
+  - LOCAL-CLAUDE.md
+  - README.md
+  - setup.sh
+  - skills
+  - example.e2e.spec.js
+  - playwright.config.js
+  - package.json
+  - package-lock.json
+  - node_modules

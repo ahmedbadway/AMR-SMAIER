@@ -45,22 +45,28 @@ document.querySelectorAll('.reveal, .reveal-up').forEach(el => io.observe(el));
 const yr = document.getElementById('year');
 if (yr) yr.textContent = new Date().getFullYear();
 
-// Contact form → mailto
+// Contact form → WhatsApp. The visitor still presses send inside WhatsApp.
+const WHATSAPP_NUMBER = '201000897762';
 const form = document.getElementById('contact-form');
 if (form) {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const d = new FormData(form);
-    const enc = v => encodeURIComponent(d.get(v) || '');
-    const body =
-      `Name: ${enc('name')}%0D%0A` +
-      `Email: ${enc('email')}%0D%0A` +
-      `Phone: ${enc('phone')}%0D%0A` +
-      `Programme: ${enc('goal')}%0D%0A%0D%0A` +
-      `${enc('message')}`;
-    window.location.href =
-      `mailto:hello@amrsamir.coach?subject=Coaching%20Enquiry&body=${body}`;
+    const value = (name) => (d.get(name) || '').toString().trim();
+    const lines = [
+      'Coaching enquiry',
+      `Name: ${value('name')}`,
+      `Email: ${value('email')}`,
+      value('phone') && `Phone: ${value('phone')}`,
+      value('goal') && `Programme: ${value('goal')}`,
+      value('message') && `\n${value('message')}`,
+    ].filter(Boolean);
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
     const status = document.getElementById('form-status');
-    if (status) status.textContent = 'Opening your email client…';
+    const dict = I18N[document.documentElement.lang] || I18N.en;
+    if (status) status.textContent = dict['contact.fStatus'];
+    const opened = window.open(url, '_blank');
+    if (opened) opened.opener = null;
+    else window.location.href = url;
   });
 }

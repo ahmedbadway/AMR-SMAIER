@@ -44,21 +44,21 @@
       <h2 data-i18n="contact.formTitle">Tell Me a Little About You.</h2>
       <p class="lede" style="margin-bottom:36px" data-i18n="contact.formLede">A few sentences is enough — I reply within 24 hours. Let's find out if we're a good fit.</p>
 
-      <form id="contact-form" class="contact-form" novalidate>
+      <form id="contact-form" class="contact-form">
         <div class="form-row">
           <div class="field">
             <label for="name" data-i18n="contact.fName">Full Name</label>
-            <input id="name" name="name" type="text" placeholder="Your name" data-i18n-placeholder="contact.fNamePh" required autocomplete="name" />
+            <input id="name" name="name" type="text" maxlength="80" placeholder="Your name" data-i18n-placeholder="contact.fNamePh" required autocomplete="name" />
           </div>
           <div class="field">
             <label for="email" data-i18n="contact.fEmail">Email Address</label>
-            <input id="email" name="email" type="email" placeholder="you@email.com" data-i18n-placeholder="contact.fEmailPh" required autocomplete="email" />
+            <input id="email" name="email" type="email" maxlength="120" placeholder="you@email.com" data-i18n-placeholder="contact.fEmailPh" required autocomplete="email" />
           </div>
         </div>
         <div class="form-row">
           <div class="field">
             <label for="phone" data-i18n="contact.fPhone">Phone / WhatsApp</label>
-            <input id="phone" name="phone" type="tel" placeholder="+20 or +965..." data-i18n-placeholder="contact.fPhonePh" autocomplete="tel" />
+            <input id="phone" name="phone" type="tel" maxlength="20" placeholder="+20 or +965..." data-i18n-placeholder="contact.fPhonePh" autocomplete="tel" />
           </div>
           <div class="field">
             <label for="goal" data-i18n="contact.fGoal">I'm Interested In</label>
@@ -74,10 +74,10 @@
         </div>
         <div class="field">
           <label for="message" data-i18n="contact.fMessage">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Current level, goals, any history or injuries I should know about…" data-i18n-placeholder="contact.fMessagePh"></textarea>
+          <textarea id="message" name="message" rows="5" maxlength="1000" placeholder="Current level, goals, any history or injuries I should know about…" data-i18n-placeholder="contact.fMessagePh"></textarea>
         </div>
         <div class="form-footer">
-          <button type="submit" class="btn btn-dark" data-i18n="contact.fSubmit">Send Message</button>
+          <button type="submit" class="btn btn-dark" data-i18n="contact.fSubmit">Send on WhatsApp</button>
           <span id="form-status" class="mono form-status"></span>
         </div>
       </form>
@@ -88,11 +88,11 @@
         <h3 data-i18n="contact.infoTitle">Direct Contact</h3>
         <div class="info-item">
           <span class="mono" data-i18n="contact.infoEmailLabel">Email</span>
-          <a href="mailto:hello@amrsamir.coach">hello@amrsamir.coach</a>
+          <a href="mailto:amrsamir@icloud.com">amrsamir@icloud.com</a>
         </div>
         <div class="info-item">
           <span class="mono" data-i18n="contact.infoWhatsappLabel">WhatsApp</span>
-          <a href="https://wa.me/201000000000">+20 100 000 0000</a>
+          <a href="https://wa.me/201000897762">+20 100 089 7762</a>
         </div>
 
         <div class="divider" style="margin:24px 0"></div>
@@ -152,7 +152,7 @@
         <p data-i18n="footer.tagline">Swimming Coach · S&C Specialist · Founder, Fit Zone Gym<br/>Cairo & Kuwait · Online Worldwide</p>
       </div>
       <div><h4 data-i18n="footer.navigate">Navigate</h4><ul><li><a href="index.html" data-i18n="nav.home">Home</a></li><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="services.html" data-i18n="nav.services">Services</a></li><li><a href="contact.html" data-i18n="nav.contact">Contact</a></li></ul></div>
-      <div><h4 data-i18n="footer.contact">Contact</h4><ul><li data-i18n="footer.email">hello@amrsamir.coach</li><li data-i18n="footer.whatsapp">WhatsApp available</li><li data-i18n="footer.location">Cairo · Kuwait</li></ul></div>
+      <div><h4 data-i18n="footer.contact">Contact</h4><ul><li data-i18n="footer.email">amrsamir@icloud.com</li><li data-i18n="footer.whatsapp">WhatsApp available</li><li data-i18n="footer.location">Cairo · Kuwait</li></ul></div>
       <div>
         <h4 data-i18n="footer.follow">Follow</h4>
         <div class="social-links">
