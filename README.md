@@ -15,7 +15,7 @@ Vanilla HTML + CSS + a tiny JS file. No build step. Deploy anywhere (GitHub Page
 - **Hero video:** drop a file at `assets/video/hero.mp4`. The poster image will show until the video loads.
 - **Images:** placeholders use `picsum.photos`. Replace with real photography (e.g. `assets/img/coach.jpg`) and update the `<img src>` references.
 - **Brand:** edit colour tokens at the top of `assets/css/styles.css`.
-- **Contact form:** currently opens the visitor's mail client. Wire up to Formspree / Resend / your backend in `assets/js/main.js`.
+- **Contact form:** opens WhatsApp with the message filled in. Change the number in `assets/js/main.js` and `contact.html`.
 
 ## Local preview
 ```bash
